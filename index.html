@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laptop</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      background: #0d0d0d;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 600px;
+      width: 100%;
+      padding: 2rem;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 span {
+      color: #7c3aed;
+    }
+
+    .sub {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: #1a1a1a;
+      border: 1px solid #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 2rem;
+    }
+
+    .spec {
+      background: #111;
+      padding: 1.2rem 1.5rem;
+    }
+
+    .spec-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #444;
+      margin-bottom: 0.3rem;
+    }
+
+    .spec-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #e5e5e5;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #7c3aed22;
+      border: 1px solid #7c3aed55;
+      color: #a78bfa;
+      font-size: 0.75rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      letter-spacing: 0.1em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="tag">Daily Driver</div>
+    <h1>Lenovo IdeaPad <span>Slim 3</span></h1>
+    <p class="sub">Ryzen 7 · EndeavourOS · KDE Plasma</p>
+
+    <div class="specs">
+      <div class="spec">
+        <div class="spec-label">CPU</div>
+        <div class="spec-value">Ryzen 7 5825U</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">RAM</div>
+        <div class="spec-value">16 GB</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">OS</div>
+        <div class="spec-value">EndeavourOS</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">DE</div>
+        <div class="spec-value">KDE Plasma</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">Shell</div>
+        <div class="spec-value">zsh + p10k</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">Terminal</div>
+        <div class="spec-value">Konsole</div>
+      </div>
+    </div>
+
+    <span class="badge">● online</span>
+  </div>
+</body>
+</html>
